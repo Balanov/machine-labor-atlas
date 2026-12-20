@@ -1,16 +1,33 @@
 # Machine Labor Atlas
 
-**Which changes in AI-credited commits can be followed into a different project's released source?**
+**Where does AI-assisted code go?** Follow 131 documented links from changes that credit AI to the released code of 33 other open-source projects. Click through to the exact lines on both sides.
 
-[Anton N. Balanov](https://orcid.org/0000-0003-1891-1147) · v0.4.0 · Evidence cutoff: 19 December 2026 UTC · Research pilot, not peer reviewed
+**[Explore the live atlas](https://balanov.github.io/machine-labor-atlas/)** · [По-русски](https://balanov.github.io/machine-labor-atlas/ru/) · [Dataset and DOI](https://doi.org/10.5281/zenodo.25456607) · [CSV](dist/chains.csv) · [JSON](dist/chains.json) · [BibTeX](CITATION.bib)
 
-[English brief](dist/State-of-Machine-Labor.md) · [Доклад на русском](dist/State-of-Machine-Labor.ru.md) · [11 new pairs](dist/new-origins.csv) · [All 131 chains](dist/chains.csv) · [33 recipients](dist/recipients.csv)
+[Anton N. Balanov](https://orcid.org/0000-0003-1891-1147) · v0.4.0 · 20 December 2026 · Research pilot · [CC BY 4.0 for the compilation](LICENSE-DATA.md)
 
-Download the repository and open **dist/index.html** in a browser. The bilingual viewer is self-contained; following links to the source repositories requires internet access. Choose **New SHAs** to explore 11 distinct source changes or **Both credits · 04** to see the two cases with recognized coauthor trailers on both ends.
+## Try one example in a minute
 
-## One case you can inspect
+The Vercel AI SDK added a way to turn live speech into text. About 92 days after the SDK release, another project added a call to that function. Both changes credit an AI co-author.
 
-In C-131 a [Vercel AI SDK change](https://github.com/vercel/ai/commit/5c5c0f5f72d9e5fbb0fc3fe268ca221f0888b8da) introduced a [streaming transcription function](https://github.com/vercel/ai/blob/c73f2efb30f30de2774dc0d12f4fe5f74811ae05/packages/ai/src/transcribe/stream-transcribe.ts#L42) and [exported it under an experimental alias](https://github.com/vercel/ai/blob/c73f2efb30f30de2774dc0d12f4fe5f74811ae05/packages/ai/src/transcribe/index.ts#L5). Another project [imported the alias](https://github.com/dtinth/vxbeamer/blob/4371c0ce1f2acc6a763960d58bcdb395f7a5cbad/packages/vxasr/src/providers/ai-gateway.ts#L2) and [called it](https://github.com/dtinth/vxbeamer/blob/e09cbc7688725ffe4e71345f8b68e8d6747513ec/packages/vxasr/src/providers/ai-gateway.ts#L53) in vxasr. The [package-specific lock entry](https://github.com/dtinth/vxbeamer/blob/e09cbc7688725ffe4e71345f8b68e8d6747513ec/pnpm-lock.yaml#L174) pins ai@7.0.127. The [downstream commit](https://github.com/dtinth/vxbeamer/commit/4371c0ce1f2acc6a763960d58bcdb395f7a5cbad) and the upstream commit both carry AI credits. Those trailers do not reveal who wrote the individual lines or whether the function ran.
+1. [See the function in the SDK](https://github.com/vercel/ai/blob/c73f2efb30f30de2774dc0d12f4fe5f74811ae05/packages/ai/src/transcribe/stream-transcribe.ts#L42).
+2. [Find the call in the released code of vxasr](https://github.com/dtinth/vxbeamer/blob/e09cbc7688725ffe4e71345f8b68e8d6747513ec/packages/vxasr/src/providers/ai-gateway.ts#L53).
+3. [Check the version selected for that package](https://github.com/dtinth/vxbeamer/blob/e09cbc7688725ffe4e71345f8b68e8d6747513ec/pnpm-lock.yaml#L174).
+
+This establishes a link in source code. A co-author credit does not tell us which lines AI wrote, whether anyone ran the function or how much work it saved.
+
+## Use the data
+
+- **Teaching:** [Remove one recipient](https://balanov.github.io/machine-labor-atlas/#lab). Why do 131 links become 32? Compare with the [reproducible count](examples/recount.mjs).
+- **Research:** [Read the field guide](DATA.md), [download the frozen dataset](https://zenodo.org/records/25456607/files/Machine-Labor-Atlas-Data-v0.4.0.zip?download=1) or [inspect the original Git revision](https://github.com/Balanov/machine-labor-atlas/tree/f303fe3afb03f613057589448aa3bd00dff25de1). The 11 most recent cases use [11 distinct new source commits](dist/new-origins.csv).
+- **Developers:** [Open all 33 recipient projects](dist/recipients.csv), [browse the full graph](https://balanov.github.io/machine-labor-atlas/dist/index.html) or run the viewer offline by opening **dist/index.html** after downloading this repository.
+- **Reading:** [Research brief in English](dist/State-of-Machine-Labor.md) · [Доклад на русском](dist/State-of-Machine-Labor.ru.md).
+
+## Cite the dataset
+
+Balanov, A. N. (2026). *Machine Labor Atlas: tracing machine-assisted software changes across projects* (Version 0.4.0) [Dataset]. Zenodo. [https://doi.org/10.5281/zenodo.25456607](https://doi.org/10.5281/zenodo.25456607)
+
+Use the release DOI above when citing these results. The [concept DOI](https://doi.org/10.5281/zenodo.25456606) follows the latest version. Use the case ID alongside the citation for individual examples.
 
 ## What the numbers mean
 
@@ -50,4 +67,4 @@ The [new receipt](evidence/origin-verification.json) covers C-121–C-131, inclu
 
 ## Attribution
 
-Cite the version you used: Balanov, A. N. (2026). *Machine Labor Atlas: tracing machine-assisted software changes across projects* (v0.4.0). This pilot was developed with AI assistance in search, code generation and drafting. [MIT](LICENSE) covers the original software. [CC BY 4.0 and exclusions](LICENSE-DATA.md) cover the original data compilation and reports. Third-party excerpts and bundled fonts retain their own terms.
+This pilot was developed with AI assistance in search, code generation and drafting. [MIT](LICENSE) covers the original software. [CC BY 4.0 and exclusions](LICENSE-DATA.md) cover the original data compilation and reports. Third-party excerpts and bundled fonts retain their own terms.

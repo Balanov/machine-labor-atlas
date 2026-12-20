@@ -1,0 +1,334 @@
+{
+  "cutoff": "2026-12-19",
+  "selection": "Targeted public release candidates. The sample is not a random draw. No qualifying match is not a negative finding. The C-101 diagnostic is outside the search.",
+  "observations": [
+    {
+      "repo": "unistack-org/micro",
+      "tag": "v5.0.4",
+      "release": "https://github.com/unistack-org/micro/releases/tag/v5.0.4",
+      "paths": [
+        "metadata/context.go"
+      ],
+      "decision": "no-qualifying-match"
+    },
+    {
+      "repo": "grafana/loki",
+      "tag": "v3.7.11",
+      "release": "https://github.com/grafana/loki/releases/tag/v3.7.11",
+      "paths": [
+        "pkg/util/grpcmeta/grpcmeta.go"
+      ],
+      "decision": "path-not-in-tag"
+    },
+    {
+      "repo": "open-telemetry/opentelemetry-go-contrib",
+      "tag": "v1.48.0",
+      "release": "https://github.com/open-telemetry/opentelemetry-go-contrib/releases/tag/v1.48.0",
+      "paths": [
+        "instrumentation/google.golang.org/grpc/otelgrpc/metadata_supplier.go"
+      ],
+      "decision": "no-qualifying-match"
+    },
+    {
+      "repo": "tecnickcom/nurago",
+      "tag": "v1.157.4",
+      "release": "https://github.com/tecnickcom/nurago/releases/tag/v1.157.4",
+      "paths": [
+        "pkg/grpcclient/interceptor.go"
+      ],
+      "decision": "C-102"
+    },
+    {
+      "repo": "navidrome/navidrome",
+      "tag": "v0.65.0",
+      "release": "https://github.com/navidrome/navidrome/releases/tag/v0.65.0",
+      "paths": [
+        "server/middlewares.go"
+      ],
+      "decision": "C-103"
+    },
+    {
+      "repo": "formancehq/ledger",
+      "tag": "v2.4.19",
+      "release": "https://github.com/formancehq/ledger/releases/tag/v2.4.19",
+      "paths": [
+        "internal/adapter/auth/http_middleware.go",
+        "internal/adapter/http/handler.go"
+      ],
+      "decision": "path-not-in-tag"
+    },
+    {
+      "repo": "filecoin-project/curio",
+      "tag": "v1.29.5",
+      "release": "https://github.com/filecoin-project/curio/releases/tag/v1.29.5",
+      "paths": [
+        "cuhttp/clientip/clientip.go"
+      ],
+      "decision": "C-104"
+    },
+    {
+      "repo": "harehare/textusm",
+      "tag": "v0.15.0",
+      "release": "https://github.com/harehare/textusm/releases/tag/v0.15.0",
+      "paths": [
+        "backend/internal/app/handler/handler.go"
+      ],
+      "decision": "C-105"
+    },
+    {
+      "repo": "distr-sh/distr",
+      "tag": "4.13.3",
+      "release": "https://github.com/distr-sh/distr/releases/tag/4.13.3",
+      "paths": [
+        "internal/registry/registry.go",
+        "internal/routing/routing.go"
+      ],
+      "decision": "C-106"
+    },
+    {
+      "repo": "PDOK/gokoala",
+      "tag": "v1.14.12",
+      "release": "https://github.com/PDOK/gokoala/releases/tag/v1.14.12",
+      "paths": [
+        "internal/engine/router.go"
+      ],
+      "decision": "C-107"
+    },
+    {
+      "repo": "Dicklesworthstone/ntm",
+      "tag": "v1.42.0",
+      "release": "https://github.com/Dicklesworthstone/ntm/releases/tag/v1.42.0",
+      "paths": [
+        "internal/serve/server.go"
+      ],
+      "decision": "no-qualifying-match"
+    },
+    {
+      "repo": "modelfront/openloc",
+      "tag": "v0.4.0",
+      "release": "https://github.com/modelfront/openloc/releases/tag/v0.4.0",
+      "paths": [
+        "internal/httputil/clientip.go"
+      ],
+      "decision": "C-108"
+    },
+    {
+      "repo": "XoRHub/waas",
+      "tag": "v0.6.0",
+      "release": "https://github.com/XoRHub/waas/releases/tag/v0.6.0",
+      "paths": [
+        "api-server/internal/server/router.go"
+      ],
+      "decision": "C-109"
+    },
+    {
+      "repo": "LanQin996/LanQin-Email",
+      "tag": "v1.3.1",
+      "release": "https://github.com/LanQin996/LanQin-Email/releases/tag/v1.3.1",
+      "paths": [
+        "apps/api/internal/app/router_auth.go"
+      ],
+      "decision": "C-110"
+    },
+    {
+      "repo": "maximseshuk/snapr",
+      "tag": "v0.1.5",
+      "release": "https://github.com/maximseshuk/snapr/releases/tag/v0.1.5",
+      "paths": [
+        "internal/app/app.go"
+      ],
+      "decision": "C-111"
+    },
+    {
+      "repo": "onegreyonewhite/easyrest",
+      "tag": "v0.24.1",
+      "release": "https://github.com/onegreyonewhite/easyrest/releases/tag/v0.24.1",
+      "paths": [
+        "internal/server/server.go"
+      ],
+      "decision": "C-112"
+    },
+    {
+      "repo": "ivanklee86/tangle",
+      "tag": "v1.1.1",
+      "release": "https://github.com/ivanklee86/tangle/releases/tag/v1.1.1",
+      "paths": [
+        "internal/tangle/server.go"
+      ],
+      "decision": "C-113"
+    },
+    {
+      "repo": "sipeed/picoclaw",
+      "tag": "v0.3.1",
+      "release": "https://github.com/sipeed/picoclaw/releases/tag/v0.3.1",
+      "paths": [
+        "web/backend/middleware/access_control.go"
+      ],
+      "decision": "no-qualifying-match"
+    },
+    {
+      "repo": "google/agentmesh",
+      "tag": "v0.4.0",
+      "release": "https://github.com/google/agentmesh/releases/tag/v0.4.0",
+      "paths": [
+        "internal/router/ingress.go"
+      ],
+      "decision": "no-qualifying-match"
+    },
+    {
+      "repo": "SimonWaldherr/HARP",
+      "tag": "v1.10.0",
+      "release": "https://github.com/SimonWaldherr/HARP/releases/tag/v1.10.0",
+      "paths": [
+        "proxy.go"
+      ],
+      "decision": "no-qualifying-match"
+    },
+    {
+      "repo": "koltyakov/expose",
+      "tag": "v0.33.0",
+      "release": "https://github.com/koltyakov/expose/releases/tag/v0.33.0",
+      "paths": [
+        "internal/server/public_helpers.go"
+      ],
+      "decision": "no-qualifying-match"
+    },
+    {
+      "repo": "kombifyio/SpeechKit",
+      "tag": "v0.83.19",
+      "release": "https://github.com/kombifyio/SpeechKit/releases/tag/v0.83.19",
+      "paths": [
+        "app/internal/server/middleware/ratelimit.go"
+      ],
+      "decision": "no-qualifying-match"
+    },
+    {
+      "repo": "wweir/warden",
+      "tag": "v0.7.5",
+      "release": "https://github.com/wweir/warden/releases/tag/v0.7.5",
+      "paths": [
+        "internal/gateway/upstream/proxy_headers.go"
+      ],
+      "decision": "no-qualifying-match"
+    },
+    {
+      "repo": "csweichel/blackwood",
+      "tag": "v0.18.1",
+      "release": "https://github.com/csweichel/blackwood/releases/tag/v0.18.1",
+      "paths": [
+        "internal/auth/handlers.go",
+        "internal/auth/token_handler.go"
+      ],
+      "decision": "no-qualifying-match"
+    },
+    {
+      "repo": "versity/versitygw",
+      "tag": "v1.12.0",
+      "release": "https://github.com/versity/versitygw/releases/tag/v1.12.0",
+      "paths": [
+        "internal/clientip/client_ip_middleware.go"
+      ],
+      "decision": "no-qualifying-match"
+    },
+    {
+      "repo": "autobrr/autobrr",
+      "tag": "v1.93.0",
+      "release": "https://github.com/autobrr/autobrr/releases/tag/v1.93.0",
+      "paths": [
+        "internal/http/server.go"
+      ],
+      "decision": "C-114"
+    },
+    {
+      "repo": "julien040/anyquery",
+      "tag": "0.5.1",
+      "release": "https://github.com/julien040/anyquery/releases/tag/0.5.1",
+      "paths": [
+        "other/websocket_tunnel/server/server.go"
+      ],
+      "decision": "C-115"
+    },
+    {
+      "repo": "enchant97/hasty-paste",
+      "tag": "v2.5.1",
+      "release": "https://github.com/enchant97/hasty-paste/releases/tag/v2.5.1",
+      "paths": [
+        "app/cmd/serve.go"
+      ],
+      "decision": "C-116"
+    },
+    {
+      "repo": "inovex/scrumlr.io",
+      "tag": "v5.6.1",
+      "release": "https://github.com/inovex/scrumlr.io/releases/tag/v5.6.1",
+      "paths": [
+        "server/src/api/router.go"
+      ],
+      "decision": "C-117"
+    },
+    {
+      "repo": "MizuchiLabs/tether",
+      "tag": "v0.7.4",
+      "release": "https://github.com/MizuchiLabs/tether/releases/tag/v0.7.4",
+      "paths": [
+        "internal/api/security.go"
+      ],
+      "decision": "C-118"
+    },
+    {
+      "repo": "wneessen/js-mailer",
+      "tag": "v1.1.4",
+      "release": "https://github.com/wneessen/js-mailer/releases/tag/v1.1.4",
+      "paths": [
+        "internal/server/routes.go"
+      ],
+      "decision": "C-119"
+    },
+    {
+      "repo": "dpeterson01/locution",
+      "tag": "v0.1.52",
+      "release": "https://github.com/dpeterson01/locution/releases/tag/v0.1.52",
+      "paths": [
+        "src-tauri/src/managers/transcription.rs"
+      ],
+      "decision": "exclude-declared-fork"
+    },
+    {
+      "repo": "knopki/memlens",
+      "tag": "v0.4.2",
+      "release": "https://github.com/knopki/memlens/releases/tag/v0.4.2",
+      "paths": [
+        "packages/core/src/config/schema.ts"
+      ],
+      "decision": "C-120"
+    },
+    {
+      "repo": "chrisryugj/korean-law-mcp",
+      "tag": "v4.15.55",
+      "release": "https://github.com/chrisryugj/korean-law-mcp/releases/tag/v4.15.55",
+      "paths": [
+        "src/tools/search.ts",
+        "src/tools/search-bulk.ts"
+      ],
+      "decision": "no-qualifying-match"
+    },
+    {
+      "repo": "TatuArvela/manifesto",
+      "tag": "v0.9.0",
+      "release": "https://github.com/TatuArvela/manifesto/releases/tag/v0.9.0",
+      "paths": [
+        "packages/server/src/validation/fields.ts"
+      ],
+      "decision": "incomplete-history"
+    },
+    {
+      "repo": "rhighs/dithered",
+      "tag": "v0.1.0",
+      "release": "https://github.com/rhighs/dithered/releases/tag/v0.1.0",
+      "paths": [
+        "src/mcp/schemas.ts"
+      ],
+      "decision": "path-not-in-tag"
+    }
+  ]
+}

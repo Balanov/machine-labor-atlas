@@ -1,0 +1,206 @@
+{
+  "sqlfluff/sqlfluff": [
+    {
+      "tag": "3.5.0",
+      "at": "2025-10-18T19:32:29Z",
+      "url": "https://github.com/sqlfluff/sqlfluff/releases/tag/3.5.0"
+    },
+    {
+      "tag": "4.0.0",
+      "at": "2026-01-15T20:58:11Z",
+      "url": "https://github.com/sqlfluff/sqlfluff/releases/tag/4.0.0"
+    },
+    {
+      "tag": "4.0.1",
+      "at": "2026-02-08T15:39:40Z",
+      "url": "https://github.com/sqlfluff/sqlfluff/releases/tag/4.0.1"
+    },
+    {
+      "tag": "4.0.1.post1",
+      "at": "2026-02-08T18:24:10Z",
+      "url": "https://github.com/sqlfluff/sqlfluff/releases/tag/4.0.1.post1"
+    },
+    {
+      "tag": "4.0.2",
+      "at": "2026-02-08T18:51:03Z",
+      "url": "https://github.com/sqlfluff/sqlfluff/releases/tag/4.0.2"
+    },
+    {
+      "tag": "4.0.3",
+      "at": "2026-02-08T21:26:05Z",
+      "url": "https://github.com/sqlfluff/sqlfluff/releases/tag/4.0.3"
+    },
+    {
+      "tag": "4.0.4",
+      "at": "2026-02-09T00:03:57Z",
+      "url": "https://github.com/sqlfluff/sqlfluff/releases/tag/4.0.4"
+    },
+    {
+      "tag": "4.1.0",
+      "at": "2026-03-26T22:37:01Z",
+      "url": "https://github.com/sqlfluff/sqlfluff/releases/tag/4.1.0"
+    },
+    {
+      "tag": "4.2.0",
+      "at": "2026-05-13T19:27:40Z",
+      "url": "https://github.com/sqlfluff/sqlfluff/releases/tag/4.2.0"
+    },
+    {
+      "tag": "4.2.1",
+      "at": "2026-05-14T21:14:42Z",
+      "url": "https://github.com/sqlfluff/sqlfluff/releases/tag/4.2.1"
+    },
+    {
+      "tag": "4.2.2",
+      "at": "2026-06-04T15:35:31Z",
+      "url": "https://github.com/sqlfluff/sqlfluff/releases/tag/4.2.2"
+    },
+    {
+      "tag": "4.3.0",
+      "at": "2026-08-07T09:00:31Z",
+      "url": "https://github.com/sqlfluff/sqlfluff/releases/tag/4.3.0"
+    },
+    {
+      "tag": "4.4.0",
+      "at": "2026-10-02T18:54:08Z",
+      "url": "https://github.com/sqlfluff/sqlfluff/releases/tag/4.4.0"
+    },
+    {
+      "tag": "4.5.0",
+      "at": "2026-10-30T20:28:09Z",
+      "url": "https://github.com/sqlfluff/sqlfluff/releases/tag/4.5.0"
+    },
+    {
+      "tag": "4.6.0",
+      "at": "2026-12-03T18:22:45Z",
+      "url": "https://github.com/sqlfluff/sqlfluff/releases/tag/4.6.0"
+    },
+    {
+      "tag": "4.6.1",
+      "at": "2026-12-17T00:39:05Z",
+      "url": "https://github.com/sqlfluff/sqlfluff/releases/tag/4.6.1"
+    }
+  ],
+  "quarylabs/sqruff": [
+    {
+      "tag": "v0.29.3",
+      "at": "2025-08-19T13:56:43Z",
+      "url": "https://github.com/quarylabs/sqruff/releases/tag/v0.29.3"
+    },
+    {
+      "tag": "v0.30.1",
+      "at": "2025-12-27T22:50:52Z",
+      "url": "https://github.com/quarylabs/sqruff/releases/tag/v0.30.1"
+    },
+    {
+      "tag": "v0.31.0",
+      "at": "2025-12-30T10:30:13Z",
+      "url": "https://github.com/quarylabs/sqruff/releases/tag/v0.31.0"
+    },
+    {
+      "tag": "v0.32.0",
+      "at": "2025-12-31T13:33:35Z",
+      "url": "https://github.com/quarylabs/sqruff/releases/tag/v0.32.0"
+    },
+    {
+      "tag": "v0.33.0",
+      "at": "2026-01-12T06:48:56Z",
+      "url": "https://github.com/quarylabs/sqruff/releases/tag/v0.33.0"
+    },
+    {
+      "tag": "v0.34.0",
+      "at": "2026-01-15T15:23:31Z",
+      "url": "https://github.com/quarylabs/sqruff/releases/tag/v0.34.0"
+    },
+    {
+      "tag": "v0.34.1",
+      "at": "2026-01-23T11:40:55Z",
+      "url": "https://github.com/quarylabs/sqruff/releases/tag/v0.34.1"
+    },
+    {
+      "tag": "v0.35.2",
+      "at": "2026-03-09T15:19:56Z",
+      "url": "https://github.com/quarylabs/sqruff/releases/tag/v0.35.2"
+    },
+    {
+      "tag": "v0.35.3",
+      "at": "2026-03-09T16:48:56Z",
+      "url": "https://github.com/quarylabs/sqruff/releases/tag/v0.35.3"
+    },
+    {
+      "tag": "v0.35.4",
+      "at": "2026-03-10T21:48:10Z",
+      "url": "https://github.com/quarylabs/sqruff/releases/tag/v0.35.4"
+    },
+    {
+      "tag": "v0.36.0",
+      "at": "2026-03-16T11:16:49Z",
+      "url": "https://github.com/quarylabs/sqruff/releases/tag/v0.36.0"
+    },
+    {
+      "tag": "v0.36.1",
+      "at": "2026-03-16T21:46:01Z",
+      "url": "https://github.com/quarylabs/sqruff/releases/tag/v0.36.1"
+    },
+    {
+      "tag": "v0.37.0",
+      "at": "2026-03-18T11:23:04Z",
+      "url": "https://github.com/quarylabs/sqruff/releases/tag/v0.37.0"
+    },
+    {
+      "tag": "v0.37.1",
+      "at": "2026-03-18T15:50:36Z",
+      "url": "https://github.com/quarylabs/sqruff/releases/tag/v0.37.1"
+    },
+    {
+      "tag": "v0.37.2",
+      "at": "2026-03-19T00:25:45Z",
+      "url": "https://github.com/quarylabs/sqruff/releases/tag/v0.37.2"
+    },
+    {
+      "tag": "v0.37.3",
+      "at": "2026-03-19T17:17:55Z",
+      "url": "https://github.com/quarylabs/sqruff/releases/tag/v0.37.3"
+    },
+    {
+      "tag": "v0.38.0",
+      "at": "2026-04-12T19:48:00Z",
+      "url": "https://github.com/quarylabs/sqruff/releases/tag/v0.38.0"
+    },
+    {
+      "tag": "v0.39.0",
+      "at": "2026-07-03T14:27:05Z",
+      "url": "https://github.com/quarylabs/sqruff/releases/tag/v0.39.0"
+    },
+    {
+      "tag": "v0.40.0",
+      "at": "2026-08-14T13:25:45Z",
+      "url": "https://github.com/quarylabs/sqruff/releases/tag/v0.40.0"
+    },
+    {
+      "tag": "v0.41.0",
+      "at": "2026-10-06T16:12:02Z",
+      "url": "https://github.com/quarylabs/sqruff/releases/tag/v0.41.0"
+    },
+    {
+      "tag": "v0.42.0",
+      "at": "2026-10-20T13:45:57Z",
+      "url": "https://github.com/quarylabs/sqruff/releases/tag/v0.42.0"
+    },
+    {
+      "tag": "v0.43.0",
+      "at": "2026-10-22T11:09:14Z",
+      "url": "https://github.com/quarylabs/sqruff/releases/tag/v0.43.0"
+    },
+    {
+      "tag": "v0.44.0",
+      "at": "2026-10-30T14:59:54Z",
+      "url": "https://github.com/quarylabs/sqruff/releases/tag/v0.44.0"
+    },
+    {
+      "tag": "v0.45.0",
+      "at": "2026-12-18T19:46:50Z",
+      "url": "https://github.com/quarylabs/sqruff/releases/tag/v0.45.0"
+    }
+  ]
+}

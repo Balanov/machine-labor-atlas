@@ -1,0 +1,18 @@
+{
+  "Airgap-Castaways/deck": "./repos/Airgap-Castaways/deck.git",
+  "ArvinLovegood/go-stock": "./repos/ArvinLovegood/go-stock.git",
+  "PrefectHQ/fastmcp": "./repos/PrefectHQ/fastmcp.git",
+  "Tencent/WeKnora": "./repos/Tencent/WeKnora.git",
+  "dtinth/vxbeamer": "./repos/dtinth/vxbeamer.git",
+  "galaxyproject/galaxy-mcp": "./repos/galaxyproject/galaxy-mcp.git",
+  "getkin/kin-openapi": "./repos/getkin/kin-openapi.git",
+  "mark3labs/mcp-go": "./repos/mark3labs/mcp-go.git",
+  "modelcontextprotocol/go-sdk": "./repos/modelcontextprotocol/go-sdk.git",
+  "mr-karan/logchef": "./repos/mr-karan/logchef.git",
+  "oakwood-commons/scafctl": "./repos/oakwood-commons/scafctl.git",
+  "opsmill/infrahub-mcp": "./repos/opsmill/infrahub-mcp.git",
+  "ostendorf-cloud/windkraft": "./repos/ostendorf-cloud/windkraft.git",
+  "standardbeagle/mcp-tui": "./repos/standardbeagle/mcp-tui.git",
+  "startreedata/mcp-pinot": "./repos/startreedata/mcp-pinot.git",
+  "vercel/ai": "./repos/vercel/ai.git"
+}

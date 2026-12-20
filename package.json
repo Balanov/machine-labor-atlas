@@ -1,0 +1,16 @@
+{
+  "name": "machine-labor-atlas",
+  "version": "0.4.0",
+  "private": true,
+  "type": "module",
+  "description": "Local research snapshot of machine-assisted software diffusion",
+  "engines": {
+    "node": ">=20"
+  },
+  "exports": "./sdk.mjs",
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "build": "node build.mjs",
+    "stats": "node cli.mjs stats"
+  }
+}

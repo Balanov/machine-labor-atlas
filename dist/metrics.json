@@ -1,0 +1,226 @@
+{
+  "snapshot": "2026-12-19",
+  "exactText": 185,
+  "openedBefore": 71,
+  "afterOpening": 113,
+  "n": 240,
+  "pin": 184,
+  "range": 32,
+  "unknown": 22,
+  "early": 2,
+  "index": 0.7666666666666667,
+  "projects": 204,
+  "uniquePins": 165,
+  "seeds": 10,
+  "unavailable": 0,
+  "partial": 3,
+  "stableAffected": 4,
+  "stableDiagnostics": 7,
+  "previewDiagnostics": 50,
+  "previewAffected": 12,
+  "trace": 131,
+  "traceRoutes": 33,
+  "recipientCount": 33,
+  "ownerCount": 33,
+  "sourceProjects": 10,
+  "sourceCommits": 114,
+  "apiCount": 30,
+  "diagnosticCount": 2,
+  "newRecipients": 11,
+  "edition03Recipients": 20,
+  "dualCredits04": 2,
+  "distinctAdditions": 11,
+  "byUpstream": [
+    {
+      "repo": "astral-sh/ruff",
+      "recipients": 2,
+      "commits": 1,
+      "chains": 2
+    },
+    {
+      "repo": "sqlfluff/sqlfluff",
+      "recipients": 1,
+      "commits": 99,
+      "chains": 99
+    },
+    {
+      "repo": "grpc/grpc-go",
+      "recipients": 1,
+      "commits": 1,
+      "chains": 1
+    },
+    {
+      "repo": "go-chi/chi",
+      "recipients": 17,
+      "commits": 1,
+      "chains": 17
+    },
+    {
+      "repo": "colinhacks/zod",
+      "recipients": 1,
+      "commits": 1,
+      "chains": 1
+    },
+    {
+      "repo": "PrefectHQ/fastmcp",
+      "recipients": 3,
+      "commits": 3,
+      "chains": 3
+    },
+    {
+      "repo": "getkin/kin-openapi",
+      "recipients": 1,
+      "commits": 1,
+      "chains": 1
+    },
+    {
+      "repo": "mark3labs/mcp-go",
+      "recipients": 5,
+      "commits": 5,
+      "chains": 5
+    },
+    {
+      "repo": "modelcontextprotocol/go-sdk",
+      "recipients": 1,
+      "commits": 1,
+      "chains": 1
+    },
+    {
+      "repo": "vercel/ai",
+      "recipients": 1,
+      "commits": 1,
+      "chains": 1
+    }
+  ],
+  "portCount": 99,
+  "traceFunnel": {
+    "linked": 161,
+    "code": 113,
+    "shared": 102,
+    "selected": 99
+  },
+  "compatible": 0,
+  "unchanged": 2,
+  "bySeed": [
+    {
+      "id": "ruff-23275",
+      "n": 24,
+      "pin": 19,
+      "range": 0,
+      "unknown": 5,
+      "early": 0,
+      "index": 0.7916666666666666,
+      "projects": 24,
+      "uniquePins": 19,
+      "seeds": 1
+    },
+    {
+      "id": "rubocop-15670",
+      "n": 24,
+      "pin": 13,
+      "range": 10,
+      "unknown": 1,
+      "early": 0,
+      "index": 0.5416666666666666,
+      "projects": 24,
+      "uniquePins": 13,
+      "seeds": 1
+    },
+    {
+      "id": "checkout-2355",
+      "n": 24,
+      "pin": 24,
+      "range": 0,
+      "unknown": 0,
+      "early": 0,
+      "index": 1,
+      "projects": 24,
+      "uniquePins": 24,
+      "seeds": 1
+    },
+    {
+      "id": "pnpm-12040",
+      "n": 24,
+      "pin": 22,
+      "range": 0,
+      "unknown": 2,
+      "early": 0,
+      "index": 0.9166666666666666,
+      "projects": 24,
+      "uniquePins": 22,
+      "seeds": 1
+    },
+    {
+      "id": "ruff-23737",
+      "n": 24,
+      "pin": 17,
+      "range": 1,
+      "unknown": 5,
+      "early": 1,
+      "index": 0.7083333333333334,
+      "projects": 24,
+      "uniquePins": 17,
+      "seeds": 1
+    },
+    {
+      "id": "checkout-2414",
+      "n": 24,
+      "pin": 24,
+      "range": 0,
+      "unknown": 0,
+      "early": 0,
+      "index": 1,
+      "projects": 24,
+      "uniquePins": 24,
+      "seeds": 1
+    },
+    {
+      "id": "ruff-23583",
+      "n": 24,
+      "pin": 17,
+      "range": 3,
+      "unknown": 3,
+      "early": 1,
+      "index": 0.7083333333333334,
+      "projects": 24,
+      "uniquePins": 17,
+      "seeds": 1
+    },
+    {
+      "id": "rubocop-15761",
+      "n": 24,
+      "pin": 13,
+      "range": 9,
+      "unknown": 2,
+      "early": 0,
+      "index": 0.5416666666666666,
+      "projects": 24,
+      "uniquePins": 13,
+      "seeds": 1
+    },
+    {
+      "id": "ruff-25152",
+      "n": 24,
+      "pin": 19,
+      "range": 5,
+      "unknown": 0,
+      "early": 0,
+      "index": 0.7916666666666666,
+      "projects": 24,
+      "uniquePins": 19,
+      "seeds": 1
+    },
+    {
+      "id": "pnpm-11826",
+      "n": 24,
+      "pin": 16,
+      "range": 4,
+      "unknown": 4,
+      "early": 0,
+      "index": 0.6666666666666666,
+      "projects": 24,
+      "uniquePins": 16,
+      "seeds": 1
+    }
+  ]
+}

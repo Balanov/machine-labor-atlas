@@ -35,7 +35,9 @@
   chips.forEach(c=>c.setAttribute('aria-pressed',String(mode===c.dataset.type)));
   const hits=new Set(filtered.map(r=>r.id));
   document.querySelectorAll('.series i').forEach((bar,k)=>bar.classList.toggle('off',!hits.has(all[k].id)));
-  $('count').textContent=count+' / 131';
+  $('credit-scope').hidden=mode!=='double';
+  const denominator=mode==='double'?all.filter(r=>r.batch==='v0.4').length:all.length;
+  $('count').textContent=count+' / '+denominator;
   $('rows').innerHTML=filtered.slice(page*step,page*step+step).map(r=>'<a class="row" href="#'+r.id+'"><small>'+r.id+'</small><strong>'+path(r)+'</strong><span class="topic">'+escape(r.symbol||r.topic)+'</span><span class="kind '+r.kind+'">'+kinds[r.kind]+'</span><span class="right">↗</span></a>').join('')||'<div class="empty">'+t('No matching cases.','Таких примеров не нашлось.')+' <button id="reset">'+t('Show all','Показать все')+'</button></div>';
   $('pageno').textContent=(page+1)+' / '+Math.ceil(count/step);document.querySelector('.pager').hidden=count<=step;
   $('prev').disabled=page===0;$('next').disabled=(page+1)*step>=count;

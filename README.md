@@ -55,6 +55,8 @@ node cli.mjs chains --query C-131
 node cli.mjs recipients
 ~~~
 
+When a query such as `node cli.mjs chains --query C-999` has no matches, the command exits successfully (status 0), writes an empty JSON array (`[]`) to stdout and prints “No chain matched the query.” to stderr. Scripts can keep parsing stdout as JSON.
+
 To repeat the additional Git checks, supply trusted local copies of the listed public repositories with the relevant tags, ancestors and blobs. Full histories are not in this release. Paths in the example maps are relative to the working directory; adjust them to match your copies. The scripts read Git objects without checking out or running the third-party projects. The GitHub release times, publication flags and ownership data were collected separately from Git.
 
 ~~~sh

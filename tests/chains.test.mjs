@@ -1,3 +1,5 @@
+import {spawnSync} from 'node:child_process';
+import {fileURLToPath} from 'node:url';
 import {test} from 'node:test';import assert from 'node:assert/strict';import fs from 'node:fs';
 import * as sdk from '../sdk.mjs';
 const load=()=>JSON.parse(fs.readFileSync(new URL('../data/snapshot.json',import.meta.url),'utf8'));
@@ -16,4 +18,23 @@ test('changing date, source SHA, path, attribution, test or identity cannot prom
 });
 test('a trace title and identity stay bound on record reorder',()=>{
  const d=load(),list=sdk.chains(d);d.traceSet.ports.reverse();d.followups.reverse();assert.deepEqual(sdk.chains(d),list);
+});
+
+function queryChain(id) {
+ const cli=fileURLToPath(new URL('../cli.mjs',import.meta.url));
+ const result=spawnSync(process.execPath,[cli,'chains','--query',id],{encoding:'utf8'});
+ assert.equal(result.status,0,result.stderr);
+ return {rows:JSON.parse(result.stdout),message:result.stderr};
+}
+
+test('an unknown chain keeps stdout as JSON and explains the empty result',()=>{
+ const {rows,message}=queryChain('C-999');
+ assert.deepEqual(rows,[]);
+ assert.match(message,/no chain matched/i);
+});
+
+test('a known chain still prints the matching row without a diagnostic',()=>{
+ const {rows,message}=queryChain('C-131');
+ assert.deepEqual(rows.map(row=>row.id),['C-131']);
+ assert.equal(message,'');
 });

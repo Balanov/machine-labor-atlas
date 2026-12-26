@@ -11,7 +11,11 @@ let result;switch(command){
  case 'chains':case 'chains-csv':{
    if(opts.seed||opts.eco||opts.level)throw Error('Use --query for chains');
    const list=chains(db), matches=opts.query?list.filter(r=>Object.values(r).join(' ').toLowerCase().includes(opts.query.toLowerCase())):list;
-   if(command==='chains')result=matches;else process.stdout.write(csv(matches,Object.keys(list[0]||{})));break;
+   if(command==='chains'){
+     result=matches;
+     if(opts.query && !matches.length)process.stderr.write('No chain matched the query.\n');
+   }else process.stdout.write(csv(matches,Object.keys(list[0]||{})));
+   break;
  }
  case 'rows':result=rows;break;case 'csv':process.stdout.write(csv(rows,Object.keys(records(db)[0])));break;
  default:throw Error('Usage: node cli.mjs stats|rows|csv|graph|chains|chains-csv|recipients|validate');

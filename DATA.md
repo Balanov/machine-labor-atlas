@@ -12,4 +12,31 @@ The canonical evidence is in data/snapshot.json. The derived tables in dist use 
 - **graph.json / metrics.json**: typed links and descriptive counts. Count chains by ID rather than graph edges. The original followups array preserves an older classification; C-101 supersedes the earlier cibuildwheel verdict in the derived view.
 - **evidence**: frozen replay results, selected screening records and release metadata. The three results have different scopes. Git replay for C-121–C-131 checks 23 tagged lines (including one extra export/declaration pair) and 22 dependency bindings. Third-party source trees are not bundled. The search is not exhaustive, and rejected or inaccessible candidates cannot be treated as negative observations.
 
+## Follow one chain: C-131
+
+C-131 is an `api-use` observation linking `vercel/ai` to `dtinth/vxbeamer`. Start with the frozen row, from the repository root (Node.js; no install step):
+
+```sh
+node cli.mjs chains --query C-131
+node cli.mjs validate
+```
+
+The first command prints one JSON row. These lines identify the example:
+
+```text
+"id": "C-131",
+"kind": "api-use",
+"source_repo": "vercel/ai",
+"target_repo": "dtinth/vxbeamer",
+```
+
+Read the two release-line witnesses in that row:
+
+1. [Upstream public export](https://github.com/vercel/ai/blob/c73f2efb30f30de2774dc0d12f4fe5f74811ae05/packages/ai/src/transcribe/index.ts#L5): the AI SDK exposes `experimental_streamTranscribe`.
+2. [Downstream provider call](https://github.com/dtinth/vxbeamer/blob/e09cbc7688725ffe4e71345f8b68e8d6747513ec/packages/vxasr/src/providers/ai-gateway.ts#L53): the provider calls that API. The row also records the shipped import and the locked dependency, `ai@7.0.127`.
+
+Use the full SHA URLs to inspect the recorded Git objects rather than today's default branches. `source_patch_line` and `target_patch_line` refer to the introducing changes; `source_line` and `target_line` refer to the inspected releases. They are separate witnesses. The second command validates the local snapshot structure; it does not independently replay the linked repositories.
+
+This observation supports a source-level API-use link with recorded release and dependency evidence. It is not evidence of copied implementation, a count of AI-written lines, proof that someone ran the function, or a measurement of users or labor saved. Commit-level co-author credit does not attribute a particular line. The frozen, purposively selected dataset is not a census or an independent human annotation.
+
 For methods, limitations and examples read dist/State-of-Machine-Labor.md or dist/State-of-Machine-Labor.ru.md. The analysis and text were prepared with AI assistance. No independent human coding or peer review has been carried out. Original compilation and reports: CC BY 4.0; see LICENSE-DATA.md for exceptions and attribution.

@@ -51,6 +51,7 @@ node --test
 node build.mjs
 node cli.mjs validate
 node cli.mjs stats
+node cli.mjs stats --json
 node cli.mjs chains --query C-131
 node cli.mjs recipients
 ~~~
@@ -68,3 +69,5 @@ The [new receipt](evidence/origin-verification.json) covers C-121–C-131, inclu
 ## Attribution
 
 This pilot was developed with AI assistance in search, code generation and drafting. [MIT](LICENSE) covers the original software. [CC BY 4.0 and exclusions](LICENSE-DATA.md) cover the original data compilation and reports. Third-party excerpts and bundled fonts retain their own terms.
+
+`stats --json` explicitly selects machine-readable statistics. In the current CLI, plain `stats` already prints the same JSON; this option preserves that output, including chain, source-commit, upstream-project and recipient counts. It is supported only by `stats`.

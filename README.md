@@ -6,6 +6,10 @@
 
 [Anton N. Balanov](https://orcid.org/0000-0003-1891-1147) · v0.4.0 · 20 December 2026 · Research pilot · [CC BY 4.0 for the compilation](LICENSE-DATA.md)
 
+[![Remove one project. 99 links disappear.](docs/readme/field-note.svg)](https://github.com/Balanov/machine-labor-atlas/blob/7d627361a4036d7a68a8752c28889882aee50df4/dist/chains.csv)
+
+**[Inspect the 131 links](https://github.com/Balanov/machine-labor-atlas/blob/7d627361a4036d7a68a8752c28889882aee50df4/dist/chains.csv)** · In this selected sample, 99 of 131 links are SQLFluff ports to Sqruff. Excluding one recipient leaves 32 links across 32 projects.
+
 ## Try one example in a minute
 
 The Vercel AI SDK added a way to turn live speech into text. About 92 days after the SDK release, another project added a call to that function. Both changes credit an AI co-author.

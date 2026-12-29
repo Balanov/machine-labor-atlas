@@ -2,13 +2,24 @@
 
 **Where does AI-assisted code go?** Follow 131 documented links from changes that credit AI to the released code of 33 other open-source projects. Click through to the exact lines on both sides.
 
+<a href="https://raw.githubusercontent.com/Balanov/machine-labor-atlas/main/docs/readme/field-note.svg?inline=1"><img width="100%" src="https://raw.githubusercontent.com/Balanov/machine-labor-atlas/main/docs/readme/field-note.svg?inline=1" alt="Remove one project. 99 links disappear."></a>
+
+<details>
+<summary><strong>Where did the 99 links go? See the recount</strong></summary>
+
+- One link pairs a source commit with a recipient project.
+- 131 links span 114 source commits and 33 recipients. Sqruff accounts for 99 direct ports from SQLFluff.
+- Excluding Sqruff leaves 32 links: 30 API uses and two diagnostic follow-ups across 32 projects.
+
+This is a selected sample, not an estimate of AI use across all open source.
+
+**[Inspect the 131 links](https://github.com/Balanov/machine-labor-atlas/blob/7d627361a4036d7a68a8752c28889882aee50df4/dist/chains.csv)**
+
+</details>
+
 **[Explore the live atlas](https://balanov.github.io/machine-labor-atlas/)** · [По-русски](https://balanov.github.io/machine-labor-atlas/ru/) · [Dataset and DOI](https://doi.org/10.5281/zenodo.25456607) · [CSV](dist/chains.csv) · [JSON](dist/chains.json) · [BibTeX](CITATION.bib)
 
 [Anton N. Balanov](https://orcid.org/0000-0003-1891-1147) · v0.4.0 · 20 December 2026 · Research pilot · [CC BY 4.0 for the compilation](LICENSE-DATA.md)
-
-[![Remove one project. 99 links disappear.](docs/readme/field-note.svg)](https://github.com/Balanov/machine-labor-atlas/blob/7d627361a4036d7a68a8752c28889882aee50df4/dist/chains.csv)
-
-**[Inspect the 131 links](https://github.com/Balanov/machine-labor-atlas/blob/7d627361a4036d7a68a8752c28889882aee50df4/dist/chains.csv)** · In this selected sample, 99 of 131 links are SQLFluff ports to Sqruff. Excluding one recipient leaves 32 links across 32 projects.
 
 ## Try one example in a minute
 

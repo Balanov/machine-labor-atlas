@@ -2,7 +2,7 @@ import fs from 'node:fs';
 import {recipientSummary} from './recipients.mjs';
 import {records,select,report,graph,validate,csv,chains} from './sdk.mjs';
 const [command='stats',...args]=process.argv.slice(2);
-const opts={};for(let i=0;i<args.length;i+=2){const k=args[i];if(!['--seed','--eco','--query','--level','--input'].includes(k)||!args[i+1])throw Error('Expected --seed | --eco | --level | --query | --input followed by value');opts[k.slice(2)]=args[i+1];}
+const opts={};for(let i=0;i<args.length;i+=2){const k=args[i];if(k==='--json'){if(command!=='stats')throw Error('--json is supported for stats only');i--;continue;}if(!['--seed','--eco','--query','--level','--input'].includes(k)||!args[i+1])throw Error('Expected --seed | --eco | --level | --query | --input followed by value');opts[k.slice(2)]=args[i+1];}
 const db=JSON.parse(fs.readFileSync(opts.input||new URL('./data/snapshot.json',import.meta.url),'utf8').replace(/^\uFEFF/,''));validate(db);
 const rows=select(records(db),opts);
 let result;switch(command){
